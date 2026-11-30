@@ -1,6 +1,6 @@
 ## 👋 Hola, soy Carlos Santiago
 
-**Ingeniero de Sistemas · CCNA** — Especialista en Redes, Alta Disponibilidad y Virtualización. Santo Domingo, República Dominicana 🇩🇴
+**Ingeniero de Sistemas · CCNA** — Especialista en Redes, Alta Disponibilidad y Virtualización. Santo Domingo, República Dominicana
 
 Diseño y opero redes resilientes con **OSPF, BGP, BFD, HSRP y vPC**; administro telefonía IP Cisco (**CUCM**), balanceo de carga y virtualización con **Cisco UCS y VMware ESXi**. Valido cada cambio en laboratorios con GNS3 y Proxmox VE antes de llevarlo a producción.
 
